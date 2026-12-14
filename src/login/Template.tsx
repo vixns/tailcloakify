@@ -220,9 +220,9 @@ export default function Template(props: TemplateProps<KcContext, I18n>) {
                 )}
             </div>
 
-            <div className={clsx(kcClsx("kcFormCardClass"), "relative z-10 max-w-md w-11/12 md:w-full rounded-lg")}>
+            <div className={clsx(kcClsx("kcFormCardClass"), "relative z-10 w-[min(28rem,calc(100%-1.5rem))] rounded-lg")}>
                 {headerLogoUrl || kcContext.properties["TAILCLOAKIFY_HEADER_LOGO_URL"] ? (
-                    <img alt={"Logo"} src={headerLogoUrl || kcContext.properties["TAILCLOAKIFY_HEADER_LOGO_URL"]} className={"mx-auto h-16 w-auto p-2"} />
+                    <img alt={"Logo"} src={headerLogoUrl || kcContext.properties["TAILCLOAKIFY_HEADER_LOGO_URL"]} className={"mx-auto h-10 w-auto max-w-[12rem] p-2 sm:h-14"} />
                 ) : (
                     <div className={"font-bold text-center text-2xl p-4"}>{msg("loginTitleHtml", realm.displayNameHtml)}</div>
                 )}
@@ -315,8 +315,8 @@ export default function Template(props: TemplateProps<KcContext, I18n>) {
                 </div>
                 <div className={"flex justify-around"}></div>
             </div>
-            <footer className={"flex justify-between max-w-md w-full mt-8 relative"}>
-                <section className={"flex flex-col ml-5"}>
+            <footer className={"flex flex-col gap-4 sm:flex-row sm:items-start sm:justify-between max-w-md w-[min(28rem,calc(100%-1.5rem))] mt-8 relative"}>
+                <section className={"flex flex-col gap-1"}>
                     {(footerImprintUrl || kcContext.properties["TAILCLOAKIFY_FOOTER_IMPRINT_URL"]) && (
                         <a
                             className={"text-secondary-600 hover:text-secondary-900 text-sm inline-flex no-underline hover:no-underline"}

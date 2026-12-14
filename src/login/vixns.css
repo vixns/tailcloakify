@@ -1,0 +1,138 @@
+/*
+ * Vixns login. Magenta primary is compiled into the utilities.
+ * Tailwind 4 inlines the gray scale, so dark mode restates those
+ * utilities. Text steps lighten; button backgrounds stay dark so
+ * text-white on bg-secondary-600 stays readable.
+ */
+
+:root {
+    color-scheme: light;
+}
+
+.kcLoginClass input:not([type="checkbox"]):not([type="radio"]):not([type="hidden"]):not([type="submit"]),
+.kcLoginClass select,
+.kcLoginClass textarea {
+    font-size: 1rem;
+    min-block-size: 2.75rem;
+}
+
+.kcLoginClass input[type="submit"],
+.kcLoginClass button[type="submit"] {
+    min-block-size: 2.75rem;
+}
+
+#kc-social-providers ul {
+    grid-template-columns: 1fr;
+}
+
+@media (min-width: 30rem) {
+    #kc-social-providers ul {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+#kc-social-providers a {
+    min-block-size: 2.75rem;
+    align-items: center;
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        color-scheme: dark;
+    }
+
+    body.kcBodyClass,
+    #kc-info-wrapper,
+    .kcLoginClass {
+        background: #1a1a1a;
+        color: #e7e7e7;
+    }
+
+    .kcLoginClass .bg-secondary-50 {
+        background-color: #121212;
+    }
+
+    .kcLoginClass .bg-secondary-100,
+    .kcLoginClass.bg-secondary-100 {
+        background-color: #1a1a1a;
+    }
+
+    .kcLoginClass .bg-secondary-600 {
+        background-color: #3a3f44;
+    }
+
+    .kcLoginClass .hover\:bg-secondary-200:hover {
+        background-color: #32363a;
+    }
+
+    .kcLoginClass .hover\:bg-secondary-700:hover {
+        background-color: #4a5056;
+    }
+
+    .kcLoginClass .text-secondary-500 {
+        color: #8a8a8a;
+    }
+
+    .kcLoginClass .text-secondary-600 {
+        color: #c8c8c8;
+    }
+
+    .kcLoginClass .text-secondary-700 {
+        color: #d6d6d6;
+    }
+
+    .kcLoginClass .text-secondary-900,
+    .kcLoginClass .hover\:text-secondary-900:hover {
+        color: #f4f4f4;
+    }
+
+    .kcLoginClass .border-secondary-200,
+    .kcLoginClass .border-gray-300 {
+        border-color: #414042;
+    }
+
+    .kcLoginClass .focus\:ring-secondary-600:focus {
+        --tw-ring-color: #8a8a8a;
+    }
+
+    .kcLoginClass .focus\:ring-offset-2:focus {
+        --tw-ring-offset-color: #1a1a1a;
+    }
+
+    .kcLoginClass .bg-white {
+        background-color: #141414;
+    }
+
+    .kcLoginClass .text-black {
+        color: #e7e7e7;
+    }
+
+    .kcLoginClass input:not([type="checkbox"]):not([type="radio"]):not([type="hidden"]):not([type="submit"]),
+    .kcLoginClass select,
+    .kcLoginClass textarea {
+        background: #141414;
+        color: #e7e7e7;
+        border-color: #414042;
+    }
+
+    .kcLoginClass input::placeholder,
+    .kcLoginClass textarea::placeholder {
+        color: #8a8a8a;
+    }
+
+    .kcLoginClass input[type="checkbox"]:not(:checked):not(:indeterminate) {
+        background-color: #141414;
+        border-color: #6b6b6b;
+    }
+
+    .kcLoginClass hr,
+    .separate:before,
+    .separate:after {
+        border-color: #414042;
+    }
+
+    #try-another-way {
+        background: #32363a;
+        color: #e7e7e7;
+    }
+}

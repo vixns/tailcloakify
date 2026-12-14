@@ -6,7 +6,19 @@ export default {
   theme: {
     extend: {
       colors: {
-        primary: colors.blue,
+        primary: {
+            50: "#fdf2f7",
+            100: "#fce7f1",
+            200: "#f9d0e4",
+            300: "#f4a8cb",
+            400: "#e05a9a",
+            500: "#d63d88",
+            600: "#B72474",
+            700: "#9a1d62",
+            800: "#801b54",
+            900: "#6b1a49",
+            950: "#3f0a28"
+        },
         secondary: colors.gray,
 
         provider: {
