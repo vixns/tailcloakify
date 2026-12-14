@@ -36,103 +36,224 @@
     align-items: center;
 }
 
+#try-another-way {
+    border: 1px solid #d4d4d8;
+}
+
 @media (prefers-color-scheme: dark) {
     :root {
         color-scheme: dark;
     }
 
     body.kcBodyClass,
-    #kc-info-wrapper,
     .kcLoginClass {
-        background: #1a1a1a;
-        color: #e7e7e7;
+        background: #0e0e11;
+        color: #f4f4f5;
     }
 
-    .kcLoginClass .bg-secondary-50 {
-        background-color: #121212;
+    .kcLoginClass .card-pf {
+        background: #222228;
+        color: #f4f4f5;
+        border: 1px solid #3f3f46;
+        border-top-width: 1px;
+        box-shadow: none;
+        padding: 1.75rem 1.5rem 1.5rem;
     }
 
-    .kcLoginClass .bg-secondary-100,
-    .kcLoginClass.bg-secondary-100 {
-        background-color: #1a1a1a;
+    .kcLoginClass h1,
+    .kcLoginClass h2,
+    .kcLoginClass label,
+    .kcLoginClass .pf-c-form__label,
+    .kcLoginClass .pf-c-form__label-text,
+    .login-pf-page .card-pf p,
+    .login-pf-page .checkbox-label {
+        color: #f4f4f5;
     }
 
-    .kcLoginClass .bg-secondary-600 {
-        background-color: #3a3f44;
+    .kcLoginClass .text-secondary-500,
+    .kcLoginClass .password-toggle-icon {
+        color: #d4d4d8;
     }
 
-    .kcLoginClass .hover\:bg-secondary-200:hover {
-        background-color: #32363a;
-    }
-
-    .kcLoginClass .hover\:bg-secondary-700:hover {
-        background-color: #4a5056;
-    }
-
-    .kcLoginClass .text-secondary-500 {
-        color: #8a8a8a;
-    }
-
-    .kcLoginClass .text-secondary-600 {
-        color: #c8c8c8;
-    }
-
-    .kcLoginClass .text-secondary-700 {
-        color: #d6d6d6;
+    .kcLoginClass .text-secondary-600,
+    .kcLoginClass .text-secondary-700,
+    .login-pf-page .login-pf-signup {
+        color: #d4d4d8;
     }
 
     .kcLoginClass .text-secondary-900,
     .kcLoginClass .hover\:text-secondary-900:hover {
-        color: #f4f4f4;
+        color: #fafafa;
+    }
+
+    .kcLoginClass .text-primary-600,
+    .kcLoginClass .text-primary-600:hover,
+    .kcLoginClass .hover\:text-primary-500:hover {
+        color: #f4a4cc;
+    }
+
+    .kcLoginClass .bg-primary-600,
+    .kcLoginClass .hover\:bg-primary-700:hover {
+        color: #ffffff;
+    }
+
+    .kcLoginClass .bg-secondary-50,
+    .kcLoginClass .bg-secondary-100,
+    .kcLoginClass.bg-secondary-100 {
+        background-color: #0e0e11;
+    }
+
+    .kcLoginClass .card-pf.bg-secondary-100,
+    .kcLoginClass .bg-secondary-600,
+    #try-another-way {
+        background-color: #3a3a44;
+        color: #ffffff;
+        border-color: #8b8b96;
+    }
+
+    .kcLoginClass .hover\:bg-secondary-200:hover,
+    .kcLoginClass .hover\:bg-secondary-700:hover,
+    #try-another-way:hover {
+        background-color: #3a3a44;
+        color: #fafafa;
     }
 
     .kcLoginClass .border-secondary-200,
-    .kcLoginClass .border-gray-300 {
-        border-color: #414042;
-    }
-
-    .kcLoginClass .focus\:ring-secondary-600:focus {
-        --tw-ring-color: #8a8a8a;
-    }
-
-    .kcLoginClass .focus\:ring-offset-2:focus {
-        --tw-ring-offset-color: #1a1a1a;
+    .kcLoginClass .border-gray-300,
+    #try-another-way,
+    #kc-social-providers a {
+        border-color: #6b6b76;
     }
 
     .kcLoginClass .bg-white {
-        background-color: #141414;
+        background-color: #16161a;
+        color: #f4f4f5;
     }
 
     .kcLoginClass .text-black {
-        color: #e7e7e7;
+        color: #f4f4f5;
     }
 
-    .kcLoginClass input:not([type="checkbox"]):not([type="radio"]):not([type="hidden"]):not([type="submit"]),
+    .kcLoginClass .pf-c-form-control,
+    .kcLoginClass input:not([type="checkbox"]):not([type="radio"]):not([type="hidden"]):not([type="submit"]):not([type="button"]),
     .kcLoginClass select,
     .kcLoginClass textarea {
-        background: #141414;
-        color: #e7e7e7;
-        border-color: #414042;
+        background-color: #16161a;
+        color: #f4f4f5;
+        border-color: #6b6b76;
+        caret-color: #f4f4f5;
+    }
+
+    .kcLoginClass .pf-c-form-control:focus,
+    .kcLoginClass input:focus,
+    .kcLoginClass select:focus,
+    .kcLoginClass textarea:focus {
+        border-color: #f4a4cc;
+        outline: none;
     }
 
     .kcLoginClass input::placeholder,
-    .kcLoginClass textarea::placeholder {
-        color: #8a8a8a;
+    .kcLoginClass textarea::placeholder,
+    .kcLoginClass .pf-c-form-control::placeholder {
+        color: #b4b4bc;
+        opacity: 1;
+    }
+
+    .kcLoginClass input:-webkit-autofill,
+    .kcLoginClass input:-webkit-autofill:hover,
+    .kcLoginClass input:-webkit-autofill:focus {
+        -webkit-text-fill-color: #f4f4f5;
+        caret-color: #f4f4f5;
+        box-shadow: 0 0 0 1000px #16161a inset;
+        transition: background-color 9999s ease-out;
     }
 
     .kcLoginClass input[type="checkbox"]:not(:checked):not(:indeterminate) {
-        background-color: #141414;
-        border-color: #6b6b6b;
+        background-color: #16161a;
+        border-color: #8a8a94;
+    }
+
+    .kcLoginClass .focus\:ring-secondary-600:focus,
+    .kcLoginClass .focus\:ring-primary-600:focus {
+        --tw-ring-color: #f4a4cc;
+    }
+
+    .kcLoginClass .focus\:ring-offset-2:focus {
+        --tw-ring-offset-color: #222228;
+    }
+
+    #kc-social-providers a {
+        background: #16161a;
+        color: #f4f4f5;
+    }
+
+    #social-github img {
+        filter: invert(1);
+    }
+
+    #kc-info-wrapper {
+        background: transparent;
+        color: #f4f4f5;
     }
 
     .kcLoginClass hr,
     .separate:before,
     .separate:after {
-        border-color: #414042;
+        border-color: #4a4a54;
     }
 
-    #try-another-way {
-        background: #32363a;
-        color: #e7e7e7;
+    #kc-current-locale-link {
+        color: #c6c6cc;
+    }
+
+    .kcLoginClass .pf-c-dropdown__menu {
+        background: #222228;
+        border: 1px solid #6b6b76;
+        box-shadow: 0 8px 24px rgb(0 0 0 / 0.45);
+    }
+
+    .kcLoginClass .pf-c-dropdown__menu-item {
+        color: #f4f4f5;
+        background: transparent;
+    }
+
+    .kcLoginClass .pf-c-dropdown__menu-item:hover,
+    .kcLoginClass .pf-c-dropdown__menu-item:focus {
+        background: #32323a;
+        color: #fafafa;
+    }
+
+    .kcLoginClass .pf-c-alert.pf-m-danger,
+    .kcLoginClass .alert-error {
+        background: #3a1c24;
+        color: #fecdd3;
+        border-color: #9f1239;
+    }
+
+    .kcLoginClass .pf-c-alert.pf-m-warning,
+    .kcLoginClass .alert-warning {
+        background: #3a2e14;
+        color: #fde68a;
+        border-color: #a16207;
+    }
+
+    .kcLoginClass .pf-c-alert.pf-m-success,
+    .kcLoginClass .alert-success {
+        background: #14301c;
+        color: #bbf7d0;
+        border-color: #166534;
+    }
+
+    .kcLoginClass .pf-c-alert.pf-m-info,
+    .kcLoginClass .alert-info {
+        background: #1a2433;
+        color: #dbeafe;
+        border-color: #1d4ed8;
+    }
+
+    .kcLoginClass .kcInputErrorMessageClass,
+    .kcLoginClass #input-error,
+    .kcLoginClass .pf-m-error {
+        color: #fecaca;
     }
 }
